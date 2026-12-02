@@ -25,7 +25,7 @@ PhD student in Computer Science at the University of Cagliari.
 
 ## A bit more
 
-Former Deliveroo rider while earning my BSc — I know what sustained performance under pressure looks like.
+Former Deliveroo rider while earning my BSc and MSc.
 
 If you're building something interesting in this space, let's talk.
 
